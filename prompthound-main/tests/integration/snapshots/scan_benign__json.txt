@@ -1,0 +1,30 @@
+{
+  "file": "<TEST_FILE_PATH>",
+  "parse_ok": true,
+  "rule_hits": [],
+  "classifier": {
+    "score": 0.008296,
+    "label": "benign",
+    "feature_importances": [
+      {
+        "feature": "body_entropy",
+        "importance": 0.049
+      }
+    ]
+  },
+  "chain_flags": [
+    {
+      "chain_name": "file_read\u2192network_send",
+      "steps": [
+        {
+          "capability": "file_read",
+          "line": 1
+        },
+        {
+          "capability": "network_send",
+          "line": 65
+        }
+      ]
+    }
+  ]
+}
